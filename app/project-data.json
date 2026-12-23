@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "name": "Customer Portal Redesign",
+      "owner": "Mona Lisa",
+      "status": "On Track",
+      "recentActivity": "Finished usability testing for the new account settings page.",
+      "priority": "High",
+      "summary": "Refresh the customer portal with a cleaner layout and faster navigation."
+    },
+    {
+      "name": "Mobile App Release 2.4",
+      "owner": "Hubot",
+      "status": "At Risk",
+      "recentActivity": "App store review flagged a permissions issue that needs a fix.",
+      "priority": "High",
+      "summary": "Ship offline mode and push notification improvements to iOS and Android."
+    },
+    {
+      "name": "Data Warehouse Migration",
+      "owner": "Octocat",
+      "status": "Blocked",
+      "recentActivity": "Waiting on security approval for the new cloud storage account.",
+      "priority": "Medium",
+      "summary": "Move reporting data from the legacy warehouse to the new analytics platform."
+    },
+    {
+      "name": "Onboarding Docs Refresh",
+      "owner": "Copilot",
+      "status": "Completed",
+      "recentActivity": "Published the updated getting-started guide and closed the tracking issue.",
+      "priority": "Low",
+      "summary": "Rewrite the new-hire onboarding docs with current tools and screenshots."
+    },
+    {
+      "name": "Internal Design System",
+      "owner": "Ducky",
+      "status": "On Track",
+      "recentActivity": "Added accessible button and badge components to the shared library.",
+      "priority": "Medium",
+      "summary": "Create reusable UI components so every team ships a consistent look."
+    }
+  ]
+}
